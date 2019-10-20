@@ -4,7 +4,7 @@
 
 1. [Установка шаблонов](https://github.com/Calabonga/Microservice-Template/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D0%B0)
 
-2. Микросервис с сервером авторизации (IdentityServer4)
+2. [Микросервис с сервером авторизации (IdentityServer4)](https://github.com/Calabonga/Microservice-Template/wiki/%D0%A2%D0%B8%D0%BF%D1%8B-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D0%BE%D0%B2)
     * Создание сервиса
     * Проекты и их предназначения
         * Core проект
@@ -111,7 +111,7 @@
     * LogsWritableController
     * Обработка результата OperationResult
 
-* Микросервис
+* [Микросервис](https://github.com/Calabonga/Microservice-Template/wiki/%D0%A2%D0%B8%D0%BF%D1%8B-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D0%BE%D0%B2)
     * Создание сервиса
     * Создание миграции
     * Настройка ConnectionString
