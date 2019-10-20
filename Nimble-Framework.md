@@ -4,7 +4,7 @@
 
 1. [Установка шаблона]()
 
-    * Адрес для скачивания
+    * [Адрес для скачивания](https://github.com/Calabonga/Microservice-Template/wiki/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-(download))
     * Папка для размещения
 
 2. Микросервис с сервером авторизации (IdentityServer4)
