@@ -11,9 +11,8 @@
     * [Проекты и их предназначения](https://github.com/Calabonga/Microservice-Template/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B-%D0%B8-%D0%B8%D1%85-%D0%BF%D1%80%D0%B5%D0%B4%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5)
     * [Стартовая страница Swagger](https://github.com/Calabonga/Microservice-Template/wiki/%D0%A1%D1%82%D0%B0%D1%80%D1%82%D0%BE%D0%B2%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-Swagger)
     * [Файлы, папки и их предназначение в проектах](https://github.com/Calabonga/Microservice-Template/wiki/%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B,-%D0%BF%D0%B0%D0%BF%D0%BA%D0%B8-%D0%B8-%D0%B8%D1%85-%D0%BF%D1%80%D0%B5%D0%B4%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0%D1%85)
-    * Program.cs
-        * Включение Seed
-    * Setup.cs
+    * [Предопреденные данные (Seed)](https://github.com/Calabonga/Microservice-Template/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-(Seed))
+    * Файл Setup.cs
         * ConfigureServicesCommon
         * ConfigureServicesSwagger
         * ConfigureServicesCors
