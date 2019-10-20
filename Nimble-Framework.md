@@ -1,7 +1,6 @@
 # Nimble Framework v.1.0.0
 
-[Что такое Nimble Framework]()
+1. [Что такое Nimble Framework](https://github.com/Calabonga/Microservice-Template/wiki/%D0%A7%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-Nimble-Framework)
 
-Nimble Framework - это набор шаблонов для построения микросервисной архитектуры на платформе ASP.NET Core. На данный момент существуют версии для ASP.NET Core 2.2 и ASP.NET Core 3.0.
 
 [Оглавление](Оглавление)
