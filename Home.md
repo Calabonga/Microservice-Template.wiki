@@ -15,7 +15,7 @@
     * [Файл Setup.cs](https://github.com/Calabonga/Microservice-Template/wiki/%D0%A4%D0%B0%D0%B9%D0%BB-Setup.cs)
     * [Engine](https://github.com/Calabonga/Microservice-Template/wiki/Engine)
     * [AutoMapper (MapperRegistration unit-tests)](https://github.com/Calabonga/Microservice-Template/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-Automapper)
-    * CurrentAppSettings + IOptions + appSettings.json
+    * [Настройки приложения CurrentAppSettings](https://github.com/Calabonga/Microservice-Template/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-CurrentAppSettings)
     * Контроллеры
         * OperationResultController создание наследника.
             * OperationResultInfo()
