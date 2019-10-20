@@ -2,4 +2,4 @@ Nimble Framework появился в виду того, что частое со
 
 Nimble Framework представляет собой набор из двух шаблонов для Visual Studio для создания проектов ASP.NET Core.
 
-[Документация](https://github.com/Calabonga/Microservice-Template/wiki/Nimble-Framework)
+[Документация по Nimble Framework](https://github.com/Calabonga/Microservice-Template/wiki/Nimble-Framework)
