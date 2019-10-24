@@ -26,7 +26,6 @@ protected override Expression<Func<UserProfile, bool>> FilterItems(Expression<Fu
     if (string.IsNullOrEmpty(queryParams.Search)) return predicate;
 
     var term = queryParams.Search.ToLower();
-    predicate = predicate.And(p => p.PonyIdentity.ToLower().Contains(term));
     predicate = predicate.Or(x => x.FirstName.ToLower().Contains(term));
     predicate = predicate.Or(x => x.LastName.ToLower().Contains(term));
     predicate = predicate.Or(x => x.MiddleName.ToLower().Contains(term));
