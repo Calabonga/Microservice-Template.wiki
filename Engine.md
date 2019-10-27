@@ -9,22 +9,7 @@ _Для версии ASP.NET Core 3.0._
     * Principal
     * ViewModelFactory
     * Validator
-    * Pipeline Create
-        * OnCreateBeforeMappingAsync()
-        * SetAuditInformation()
-        * OnCreateBeforeAnyValidationsAsync()
-        * ValidateUserAccessRights()
-        * OnCreateBeforeSaveChangesAsync()
-        * OnCreateAfterSaveChangesSuccessAsync()
-        * OnCreateAfterSaveChangesFailedAsync()
-    * Pipeline Update
-        * SetAuditInformation()
-        * OnUpdateBeforeMappingsAsync()
-        * OnUpdateBeforeAnyValidationsAsync()
-        * ValidateUserAccessRights()
-        * OnUpdateBeforeSaveChangesAsync()
-        * OnUpdateAfterSaveChangesFailedAsync()
-        * OnUpdateAfterSaveChangesSuccessAsync()
+    * [Последовательность выполнения в методах PostItem и PutItem](https://github.com/Calabonga/Microservice-Template/wiki/PostItem-%D0%B8-PutItem-%D0%B2-EnitityManager)
 * EnitytValidator
     * ValidateOnInsert()
     * ValidateOnUpdate()
