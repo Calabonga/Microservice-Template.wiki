@@ -1,3 +1,5 @@
+_Для версии ASP.NET Core 3.0._
+
 ## Create
 
 `EntityManager` последовательность выполнения метода `PostItem`:
