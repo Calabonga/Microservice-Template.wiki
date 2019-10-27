@@ -15,6 +15,7 @@
 `EntityManager` последовательность выполнения метода `PutItem`:
 
 1. FindEntity
+1. SetAuditInformation
 1. OnUpdateBeforeMappingsAsync
 1. OnUpdateBeforeAnyValidationsAsync
 1. ValidateUserAccessRights
