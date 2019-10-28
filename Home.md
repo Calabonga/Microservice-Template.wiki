@@ -43,7 +43,7 @@ Nimble Framework (далее Nimble) позволяет создавать из 
 
 ## Startup файл
 
-[Файл Setup.cs](https://github.com/Calabonga/Microservice-Template/wiki/%D0%A4%D0%B0%D0%B9%D0%BB-Setup.cs) является отправной точкой при запуске приложения. В нем происходит настройка системы и платформы для коррекной работы.
+[Файл Setup.cs](https://github.com/Calabonga/Microservice-Template/wiki/%D0%A4%D0%B0%D0%B9%D0%BB-Setup.cs) является отправной точкой при запуске приложения. В нем происходит настройка системы и платформы для корректной работы.
 
 ## Engine папка
 
