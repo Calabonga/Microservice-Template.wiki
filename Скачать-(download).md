@@ -1,4 +1,4 @@
-Существуют две версии шабона, которые мы можете скачать.
+Существуют две версии шаблонов, которые мы можете скачать.
 
 [ASP.NET Core 2.2](https://github.com/Calabonga/microservice-template/tree/master/Output/AspNetCore-v.2.2) - Шаблоны для версии ASP.NET Core 2.2
 
