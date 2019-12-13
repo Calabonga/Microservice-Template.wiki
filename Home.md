@@ -2,6 +2,10 @@ _Документация: версии ASP.NET Core 3.0._
 
 _Текущая версия Nimble: 1.0.0._
 
+## Версии шаблонов
+
+Версии шаблонов для ASP.NET Core 3.0 и ASP.NET Core 3.1 не имеет никаких принципиальных отличий. Документация для 3.0 абсолютно совпадает для 3.1.
+
 ## Описание
 
 Предназначение: Позволяет упростить создание микросервисов или backend-сервера для SPA на базе ASP.NET Core.
@@ -52,6 +56,8 @@ Nimble Framework (далее Nimble) позволяет создавать из 
 ## Swagger как UI
 
 И в версии для 2.2 и для версии 3.0 в шаблонах используется очень полезный инструмент - [Swagger](https://github.com/Calabonga/Microservice-Template/wiki/%D0%A1%D1%82%D0%B0%D1%80%D1%82%D0%BE%D0%B2%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-Swagger).
+
+![Logo](https://github.com/Calabonga/Microservice-Template/blob/master/Whatnot/2019-12-13_1115.png)
 
 ## Automapper
 
