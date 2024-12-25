@@ -42,4 +42,4 @@ dotnet new list
 
 ## Примеры подключения других клиентов
 
-[Blazor Web App](Blazor-Web-App-Sample.md) - простое приложение, авторизация которого делегирована серверу авторизации `Calabonga.Microservice.IdentityModule`.
+[Blazor Web App](Blazor-Web-App-Sample) - простое приложение, авторизация которого делегирована серверу авторизации `Calabonga.Microservice.IdentityModule`.
