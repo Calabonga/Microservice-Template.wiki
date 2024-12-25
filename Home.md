@@ -39,3 +39,7 @@ dotnet new list
 ### JetBrains Rider
 
 ![JetBrains Rider create new project screen](https://github.com/Calabonga/Microservice-Template/blob/master/Whatnot/nimble_rider.png)
+
+## Примеры подключения других клиентов
+
+[Blazor Web App](Blazor-Web-App-Sample.md) - простое приложение, авторизация которого делегирована серверу авторизации `Calabonga.Microservice.IdentityModule`.
