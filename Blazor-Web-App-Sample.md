@@ -23,6 +23,9 @@
 7. Подтвердите выход на сервере авторизации.
 ![image](https://github.com/user-attachments/assets/2762f842-d443-41fb-941a-86d977c63875)
 
+8. Можно снова входить, если есть такое желание
+![image](https://github.com/user-attachments/assets/e7d57438-aac8-42ce-987b-3b7ca58e7ce6)
+
 Вуаля! [Донаты принимаются](https://boosty.to/calabonga/donate)
 
 Voila! [Donates are welcome](https://boosty.to/calabonga/donate)
