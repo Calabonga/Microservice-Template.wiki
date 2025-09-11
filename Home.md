@@ -4,7 +4,7 @@
 
 Созданы шаблоны для `dotnet CLI`, а значит их можно установить. Сделать это очень просто через команду `dotnet`. Например, чтобы установить шаблон для `Microservice Identity Module` достаточно выполнить команду:
 
-``` bash
+```bash
 dotnet new install Calabonga.Microservice.IdentityModule.Template
 ```
 
@@ -14,10 +14,21 @@ dotnet new install Calabonga.Microservice.IdentityModule.Template
 
 А для установки `Microservice Module` нужно такую команду:
 
-``` bash
+```bash
 dotnet new install Calabonga.Microservice.Module.Template
 ```
 ![Install module](https://github.com/Calabonga/Microservice-Template/blob/master/Whatnot/install_module.png) 
+
+А для установки `ASP.NET Core RazorPages` нужно такую команду:
+
+```bash
+dotnet new install Calabonga.AspNetCoreRazorPages.Template
+```
+
+Для удаления пакета `ASP.NET Core RazorPages` нужно такую команду:
+```bash
+dotnet new uninstall Calabonga.AspNetCoreRazorPages.Template
+```
 
 ## Проверка установки
 
