@@ -19,6 +19,8 @@ dotnet new install Calabonga.Microservice.Module.Template
 ```
 ![Install module](https://github.com/Calabonga/Microservice-Template/blob/master/Whatnot/install_module.png) 
 
+## Microservice ASP.NET Razor Pages
+
 А для установки `ASP.NET Core RazorPages` нужно такую команду:
 
 ```bash
